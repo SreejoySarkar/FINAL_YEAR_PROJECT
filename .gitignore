@@ -11,8 +11,6 @@ venv/
 tokens*.txt
 .env_recovery_backup
 **/audit_*backup*.json
-postman/globals/workspace.globals.yaml
-
 # Frontend dependencies and build output
 node_modules/
 frontend/dist/
