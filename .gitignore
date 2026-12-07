@@ -1,0 +1,23 @@
+.env
+__pycache__/
+*.pyc
+secure_keys/
+db.sqlite3
+media/
+.pytest_cache/
+tests/performance/fixtures.json
+venv/
+.venv/
+tokens*.txt
+.env_recovery_backup
+**/audit_*backup*.json
+postman/globals/workspace.globals.yaml
+
+# Frontend dependencies and build output
+node_modules/
+frontend/dist/
+
+*.log
+.coverage
+htmlcov/
+
